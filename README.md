@@ -67,7 +67,7 @@ Building human-centred cybersecurity solutions for small and medium-sized busine
 
 ## Certifications & Professional Development
 
-- ISC2 SSCP, Comptia Security+, 
+- ISC2 SSCP, Comptia Security+
 - Microsoft SC-200 — In preparation
 ## Certifications & Professional Development
 ![SSCP](https://img.shields.io/badge/ISC2-SSCP-174D47?style=for-the-badge)
@@ -78,8 +78,6 @@ Building human-centred cybersecurity solutions for small and medium-sized busine
 - KQL threat hunting and detection development
 - Cloud and identity security
 - Cybersecurity innovation
-
-
 
 
 
