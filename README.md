@@ -21,7 +21,7 @@ Experienced in enterprise security monitoring, threat hunting, incident response
 
 Enterprise-inspired, multi-vendor SOC engineering lab exploring SIEM, XDR, cloud security, threat intelligence and security automation.
 
-### Cybrlingo
+### Cybrlingo. (https://github.com/johncyberlingo-crypto/cybrlingo)
 
 Building human-centred cybersecurity solutions for small and medium-sized businesses.
 
