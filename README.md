@@ -1,5 +1,4 @@
-
-
+![Cybersecurity Banner](./banner.png)
 ## About Me
 
 Cybersecurity professional passionate about security operations, detection engineering, cloud security and continuous innovation.
