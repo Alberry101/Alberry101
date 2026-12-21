@@ -27,7 +27,7 @@ Experienced in enterprise security monitoring, threat hunting, incident response
 
 Connecting programming, scripting, data analysis and infrastructure engineering with practical cybersecurity projects.
 
-![Cyber Labs Repository Ecosystem](./ecosystem.png)
+![Cyber Labs Repository Ecosystem](./ecosystem-v2.png)
 
 ## Technical Engineering Series
 | Technology | Series | Practical Application |
@@ -94,5 +94,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ## GitHub Activity
+![GitHub Contributions](https://streak-stats.demolab.com?user=Alberry101&theme=dark&hide_border=true&background=0D1117&ring=00D084&fire=00D084&currStreakLabel=00D084)
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Alberry101&bg_color=0D1117&color=FFFFFF&line=00D084&point=00D4FF&area=true&hide_border=true)
