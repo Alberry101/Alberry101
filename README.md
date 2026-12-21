@@ -6,15 +6,23 @@ Cybersecurity professional passionate about security operations, detection engin
 Experienced in enterprise security monitoring, threat hunting, incident response and vulnerability management.
 
 ## Technical Ecosystem
+## Technical Ecosystem
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
-![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat-square)
-![Defender](https://img.shields.io/badge/Defender_XDR-0067B8?style=flat-square)
-![Splunk](https://img.shields.io/badge/Splunk-181818?style=flat-square)
-![KQL](https://img.shields.io/badge/KQL-00897B?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
-![Tenable](https://img.shields.io/badge/Tenable-00A98F?style=flat-square)
+**Security Operations & Cloud**
 
+![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-174D47?style=for-the-badge)
+![Defender](https://img.shields.io/badge/Defender_XDR-174D47?style=for-the-badge)
+![Splunk](https://img.shields.io/badge/Splunk-174D47?style=for-the-badge&logo=splunk&logoColor=white)
+![Entra](https://img.shields.io/badge/Entra_ID-174D47?style=for-the-badge)
+![Tenable](https://img.shields.io/badge/Tenable-174D47?style=for-the-badge)
+![KQL](https://img.shields.io/badge/KQL-174D47?style=for-the-badge)
+![Cisco](https://img.shields.io/badge/Cisco-174D47?style=for-the-badge&logo=cisco&logoColor=white)
+
+**Engineering & Development**
+
+![Technical Skills](https://skillicons.dev/icons?i=azure,py,linux,git,github&theme=dark)
+
+---
 ## Featured Projects
 
 ### [Cyber Labs 101](https://github.com/Alberry101/Cyber-Labs-101)
