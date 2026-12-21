@@ -1,4 +1,4 @@
-![Cybersecurity Banner](./banner.png)
+
 
 ## About Me
 
