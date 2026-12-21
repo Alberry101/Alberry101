@@ -23,26 +23,46 @@ Experienced in enterprise security monitoring, threat hunting, incident response
 
 ---
 ## Technical Engineering Series
+## Repository Ecosystem
 
-![Technical Series](https://skillicons.dev/icons?i=py,bash,powershell,mysql,terraform&theme=dark)
+Connecting programming, scripting, data analysis and infrastructure engineering with practical cybersecurity projects.
 
-A structured series exploring programming, scripting, data analysis and Infrastructure as Code, with practical applications across my Cyber Labs ecosystem.
+```mermaid
+flowchart TD
+    P[Python] --> H[Cyber Labs Ecosystem]
+    B[Bash] --> H
+    PS[PowerShell] --> H
+    S[SQL] --> H
+    T[Terraform] --> H
 
-| Series | Focus | Status |
-| :--- | :--- | :--- |
-| Python Series | Security automation and log analysis | Planned |
-| Bash Series | Linux security and automation | Planned |
-| PowerShell Series | Windows security and incident response | Planned |
-| SQL Series | Data analysis and database security | Planned |
-| Terraform Series | Infrastructure as Code and cloud security | Planned |
+    H --> L1[Cyber Labs 101]
+    H --> L2[Cyber Labs 102]
+    H --> L3[Cyber Labs 103+]
+
+    classDef series fill:#163D36,stroke:#289B83,color:#FFFFFF
+    classDef hub fill:#174D47,stroke:#36CFAE,color:#FFFFFF
+    classDef labs fill:#161B22,stroke:#355F57,color:#FFFFFF
+
+    class P,B,PS,S,T series
+    class H hub
+    class L1,L2,L3 labs
+```
+
+## Technical Engineering Series
+
+| Technology | Series | Practical Application |
+| :---: | :--- | :--- |
+| <img src="https://skillicons.dev/icons?i=py" width="35"/> | **Python Series** | Security automation and log analysis |
+| <img src="https://skillicons.dev/icons?i=bash" width="35"/> | **Bash Series** | Linux security and automation |
+| <img src="https://skillicons.dev/icons?i=powershell" width="35"/> | **PowerShell Series** | Endpoint security and incident response |
+| <img src="https://skillicons.dev/icons?i=mysql" width="35"/> | **SQL Series** | Security data analysis and database security |
+| <img src="https://skillicons.dev/icons?i=terraform" width="35"/> | **Terraform Series** | Infrastructure as Code and cloud security |
 
 ## Cyber Labs Series
 
-A progressive collection of hands-on cybersecurity engineering projects, integrating the technical engineering series into practical security environments.
-
-- [Cyber Labs 101](https://github.com/Alberry101/Cyber-Labs-101) — Enterprise SOC Engineering Lab
-- Cyber Labs 102 — Planned
-- Cyber Labs 103 — Planned
+- **[Cyber Labs 101](https://github.com/Alberry101/Cyber-Labs-101)** — In development
+- **Cyber Labs 102** — Planned
+- **Cyber Labs 103** — Planned
 
 ---
 
