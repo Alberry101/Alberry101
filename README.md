@@ -51,6 +51,7 @@ Connecting programming, scripting, data analysis and infrastructure engineering 
 | Project | Overview |
 | :--- | :--- |
 | **[Cyber Labs 101](https://github.com/Alberry101/Cyber-Labs-101)** | Enterprise SOC engineering, SIEM, XDR, detection engineering and threat intelligence. |
+
 | **Cybrlingo** | Human-centred cybersecurity innovation and practical cyber awareness solutions for SMEs. |
 
 ---
