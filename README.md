@@ -63,7 +63,6 @@ Enterprise-inspired, multi-vendor SOC engineering lab exploring SIEM, XDR, cloud
 
 Building human-centred cybersecurity solutions for small and medium-sized businesses.
 
-Building human-centred cybersecurity solutions for small and medium-sized businesses.
 
 ## Certifications & Professional Development
 
