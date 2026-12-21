@@ -22,7 +22,7 @@ Experienced in enterprise security monitoring, threat hunting, incident response
 ![Technical Skills](https://skillicons.dev/icons?i=azure,py,linux,git,github&theme=dark)
 
 ---
-## Technical Engineering Series
+
 ## Repository Ecosystem
 
 Connecting programming, scripting, data analysis and infrastructure engineering with practical cybersecurity projects.
