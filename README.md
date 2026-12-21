@@ -27,29 +27,9 @@ Experienced in enterprise security monitoring, threat hunting, incident response
 
 Connecting programming, scripting, data analysis and infrastructure engineering with practical cybersecurity projects.
 
-```mermaid
-flowchart TD
-    P[Python] --> H[Cyber Labs Ecosystem]
-    B[Bash] --> H
-    PS[PowerShell] --> H
-    S[SQL] --> H
-    T[Terraform] --> H
-
-    H --> L1[Cyber Labs 101]
-    H --> L2[Cyber Labs 102]
-    H --> L3[Cyber Labs 103+]
-
-    classDef series fill:#163D36,stroke:#289B83,color:#FFFFFF
-    classDef hub fill:#174D47,stroke:#36CFAE,color:#FFFFFF
-    classDef labs fill:#161B22,stroke:#355F57,color:#FFFFFF
-
-    class P,B,PS,S,T series
-    class H hub
-    class L1,L2,L3 labs
-```
+![Cyber Labs Repository Ecosystem](./ecosystem.png)
 
 ## Technical Engineering Series
-
 | Technology | Series | Practical Application |
 | :---: | :--- | :--- |
 | <img src="https://skillicons.dev/icons?i=py" width="35"/> | **Python Series** | Security automation and log analysis |
